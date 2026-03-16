@@ -1,0 +1,6 @@
+transaction_id,user_id,date,category,amount,currency
+101,U001,2023-10-01,Food,15.50,USD
+102,U001,2023-10-01,Transport,5.00,usd
+103,U002,2023-10-02,Groceries,,USD
+104,U001,2023-10-03,Food,20.00,USD
+105,U003,2023-10-03,Utilities,100.00,USD

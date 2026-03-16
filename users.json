@@ -1,0 +1,5 @@
+[
+  {"user_id": "U001", "name": "Aarav", "region": "North"},
+  {"user_id": "U002", "name": "Priya", "region": "South"},
+  {"user_id": "U003", "name": "Rohan", "region": "East"}
+]
